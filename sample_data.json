@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Asha",
+    "email": "asha@example.com",
+    "age": 16
+  },
+  {
+    "name": "Ben",
+    "email": "ben.example.com",
+    "age": 170
+  },
+  {
+    "name": "Asha",
+    "email": "asha@example.com",
+    "age": 16
+  },
+  {
+    "name": "Mira",
+    "email": "mira@example.com",
+    "age": null
+  }
+]
