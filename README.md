@@ -51,3 +51,6 @@ python -m streamlit run dashboard.py
 ```powershell
 python -m pytest -q
 ```
+## Preview
+
+![Data Quality Validator dashboard](dashboard-preview.png)
